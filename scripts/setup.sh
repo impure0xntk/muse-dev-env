@@ -5,7 +5,7 @@ set -euo pipefail
 
 REPOS=("$@")
 if [ ${#REPOS[@]} -eq 0 ]; then
-  REPOS=(nixos-base home-manager-base nix-lib nix-pkgs muse-nix-env)
+  REPOS=(nixos-base home-manager-base nix-lib nix-pkgs muse-nix-env muse-dev-env)
 fi
 
 SSH_DIR="$HOME/.ssh"
