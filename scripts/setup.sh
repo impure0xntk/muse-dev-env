@@ -49,6 +49,14 @@ chmod 600 "$SSH_DIR/config"
 # passwd home, which differs from $HOME in this VM)
 git config --global user.name Muse
 git config --global user.email muse@muse.ai
+git config --global author.name Muse
+git config --global author.email muse@muse.ai
+git config --global committer.name Muse
+git config --global committer.email muse@muse.ai
+git config --global init.defaultBranch main
+git config --global pull.rebase true
+git config --global fetch.prune true
+git config --global push.default simple
 git config --global core.sshCommand "ssh -F $SSH_DIR/config"
 
 echo
