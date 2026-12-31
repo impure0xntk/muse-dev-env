@@ -9,7 +9,8 @@ replacement.
 
 ## What it sets up
 
-- Git identity: `Muse <muse@muse.ai>`
+- Git identity: `Muse <muse@muse.ai>` (user/author/committer), plus
+  `init.defaultBranch=main`, `pull.rebase`, `fetch.prune`, `push.default=simple`
 - `core.sshCommand` pointing at the SSH config below
 - Per-repository GitHub deploy keys (`~/.ssh/deploy/<repo>`, generated
   locally, never committed) reached via `ssh.github.com:443` through the
@@ -25,7 +26,9 @@ replacement.
 ## Usage
 
 ```sh
-./scripts/setup.sh nixos-base home-manager-base nix-lib nix-pkgs muse-nix-env
+make setup    # or: ./scripts/setup.sh <repo ...>
+make verify   # git ls-remote each repository
+make keys     # print public keys to register
 ```
 
 The script is idempotent. It generates missing deploy keys, writes
