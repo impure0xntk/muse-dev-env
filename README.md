@@ -15,6 +15,9 @@ replacement.
 - Per-repository GitHub deploy keys (`~/.ssh/deploy/<repo>`, generated
   locally, never committed) reached via `ssh.github.com:443` through the
   egress proxy (`ProxyCommand nc -X connect -x 198.19.0.1:3128`)
+- Homelab reconcile (`homelab/`): generic, config-driven restoration of
+  the WSS/WireGuard tunnel and the MCP tool tree after VM replacement.
+  Site-specific values live only in `~/.config/muse-homelab/config.json`.
 
 ## Prerequisites (user actions)
 
